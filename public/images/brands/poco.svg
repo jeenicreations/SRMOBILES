@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="240" height="280" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg-poco" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EEF1F6"/>
+      <stop offset="100%" stop-color="#E4E9F1"/>
+    </linearGradient>
+    <linearGradient id="frame-poco" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C5CDD9"/>
+      <stop offset="50%" stop-color="#7D899B"/>
+      <stop offset="100%" stop-color="#C5CDD9"/>
+    </linearGradient>
+    <linearGradient id="body-poco" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#242A36"/>
+      <stop offset="100%" stop-color="#12161E"/>
+    </linearGradient>
+    <linearGradient id="sheen-poco" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="lens-poco" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#3C599B"/>
+      <stop offset="45%" stop-color="#0E1A30"/>
+      <stop offset="100%" stop-color="#050912"/>
+    </radialGradient>
+    <radialGradient id="shadow-poco" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0B1424" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#0B1424" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0B1424" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="240" height="280" rx="16" fill="url(#bg-poco)"/>
+  <ellipse cx="120" cy="249" rx="64" ry="11" fill="url(#shadow-poco)"/>
+
+  <!-- Side buttons -->
+  <rect x="179" y="84" width="3" height="22" rx="1.5" fill="#7D899B"/>
+  <rect x="58" y="76" width="3" height="18" rx="1.5" fill="#7D899B"/>
+  <rect x="58" y="100" width="3" height="18" rx="1.5" fill="#7D899B"/>
+
+  <!-- Outer metal frame -->
+  <rect x="61" y="28" width="118" height="218" rx="22" fill="url(#frame-poco)"/>
+  <!-- Inner glass back -->
+  <rect x="64" y="31" width="112" height="212" rx="19.5" fill="url(#body-poco)"/>
+  <!-- Subtle studio sheen -->
+  <path d="M64 50.5C64 39.7 72.7 31 83.5 31H156.5C167.3 31 176 39.7 176 50.5V125L64 185V50.5Z" fill="url(#sheen-poco)"/>
+  
+  
+      <rect x="64" y="36" width="112" height="46" rx="12" fill="#0E121A" stroke="#535F73" stroke-width="1"/>
+      
+  <circle cx="86" cy="59" r="9.6" fill="#172030" stroke="#E0B83B" stroke-width="1.4"/>
+  <circle cx="86" cy="59" r="5.4" fill="url(#lens-poco)"/>
+  <circle cx="83.9" cy="56.7" r="2.1" fill="#90B4FF" fill-opacity="0.55"/>
+      
+  <circle cx="112" cy="59" r="9.6" fill="#172030" stroke="#9DA8B9" stroke-width="1.4"/>
+  <circle cx="112" cy="59" r="5.4" fill="url(#lens-poco)"/>
+  <circle cx="109.9" cy="56.7" r="2.1" fill="#90B4FF" fill-opacity="0.55"/>
+      <circle cx="134" cy="51" r="4.5" fill="#1D2636" stroke="#7A8698" stroke-width="0.8"/>
+      <circle cx="134" cy="67" r="3" fill="#F4E7CA"/>
+      <rect x="148" y="55" width="16" height="8" rx="4" fill="#E0B83B" fill-opacity="0.85"/>
+    
+  <!-- Subtle bottom accent dot/line -->
+  <rect x="108" y="218" width="24" height="2.2" rx="1.1" fill="#214DCE" fill-opacity="0.28"/>
+</svg>

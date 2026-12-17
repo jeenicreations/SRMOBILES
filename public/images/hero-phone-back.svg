@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" width="360" height="480" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="hb-frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DCE3ED"/>
+      <stop offset="45%" stop-color="#9BA7B8"/>
+      <stop offset="100%" stop-color="#D2DAE5"/>
+    </linearGradient>
+    <linearGradient id="hb-body" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#192844"/>
+      <stop offset="55%" stop-color="#0E192E"/>
+      <stop offset="100%" stop-color="#09101E"/>
+    </linearGradient>
+    <linearGradient id="hb-sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.20"/>
+      <stop offset="40%" stop-color="#214DCE" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hb-lens" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#486EC4"/>
+      <stop offset="45%" stop-color="#101E38"/>
+      <stop offset="100%" stop-color="#050912"/>
+    </radialGradient>
+    <radialGradient id="hb-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0B1424" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#0B1424" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0B1424" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="180" cy="442" rx="105" ry="18" fill="url(#hb-shadow)"/>
+  <!-- Side buttons -->
+  <rect x="275" y="138" width="4" height="36" rx="2" fill="#95A1B3"/>
+  <rect x="81" y="122" width="4" height="28" rx="2" fill="#95A1B3"/>
+  <rect x="81" y="160" width="4" height="28" rx="2" fill="#95A1B3"/>
+  <!-- Outer frame -->
+  <rect x="85" y="34" width="190" height="384" rx="34" fill="url(#hb-frame)"/>
+  <!-- Back glass -->
+  <rect x="90" y="39" width="180" height="374" rx="30" fill="url(#hb-body)"/>
+  <path d="M90 69C90 52.4 103.4 39 120 39H240C256.6 39 270 52.4 270 69V195L90 295V69Z" fill="url(#hb-sheen)"/>
+  <!-- Camera plateau -->
+  <rect x="104" y="53" width="84" height="86" rx="22" fill="#131F36" stroke="#C2CAD6" stroke-opacity="0.48" stroke-width="1.5"/>
+  <circle cx="128" cy="77" r="15" fill="#0B111E" stroke="#C2CAD6" stroke-width="1.8"/>
+  <circle cx="128" cy="77" r="9" fill="url(#hb-lens)"/>
+  <circle cx="125" cy="74" r="3" fill="#9AB8FF" fill-opacity="0.6"/>
+  <circle cx="128" cy="114" r="15" fill="#0B111E" stroke="#C2CAD6" stroke-width="1.8"/>
+  <circle cx="128" cy="114" r="9" fill="url(#hb-lens)"/>
+  <circle cx="125" cy="111" r="3" fill="#9AB8FF" fill-opacity="0.6"/>
+  <circle cx="164" cy="95.5" r="15" fill="#0B111E" stroke="#C2CAD6" stroke-width="1.8"/>
+  <circle cx="164" cy="95.5" r="9" fill="url(#hb-lens)"/>
+  <circle cx="161" cy="92.5" r="3" fill="#9AB8FF" fill-opacity="0.6"/>
+  <circle cx="164" cy="68" r="5" fill="#F5E9C9"/>
+  <circle cx="164" cy="122" r="4.5" fill="#0B1322" stroke="#6E7C92" stroke-width="1"/>
+  <!-- Subtle unbranded geometric mark -->
+  <circle cx="180" cy="226" r="16" fill="none" stroke="#C2CAD6" stroke-opacity="0.16" stroke-width="1.2"/>
+</svg>

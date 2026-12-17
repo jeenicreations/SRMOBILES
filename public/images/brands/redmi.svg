@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="240" height="280" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg-redmi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EEF1F6"/>
+      <stop offset="100%" stop-color="#E4E9F1"/>
+    </linearGradient>
+    <linearGradient id="frame-redmi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D0D8E4"/>
+      <stop offset="50%" stop-color="#8D99AC"/>
+      <stop offset="100%" stop-color="#D0D8E4"/>
+    </linearGradient>
+    <linearGradient id="body-redmi" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#314463"/>
+      <stop offset="100%" stop-color="#1B283E"/>
+    </linearGradient>
+    <linearGradient id="sheen-redmi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="lens-redmi" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#3C599B"/>
+      <stop offset="45%" stop-color="#0E1A30"/>
+      <stop offset="100%" stop-color="#050912"/>
+    </radialGradient>
+    <radialGradient id="shadow-redmi" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0B1424" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#0B1424" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0B1424" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="240" height="280" rx="16" fill="url(#bg-redmi)"/>
+  <ellipse cx="120" cy="249" rx="64" ry="11" fill="url(#shadow-redmi)"/>
+
+  <!-- Side buttons -->
+  <rect x="179" y="84" width="3" height="22" rx="1.5" fill="#8D99AC"/>
+  <rect x="58" y="76" width="3" height="18" rx="1.5" fill="#8D99AC"/>
+  <rect x="58" y="100" width="3" height="18" rx="1.5" fill="#8D99AC"/>
+
+  <!-- Outer metal frame -->
+  <rect x="61" y="28" width="118" height="218" rx="22" fill="url(#frame-redmi)"/>
+  <!-- Inner glass back -->
+  <rect x="64" y="31" width="112" height="212" rx="19.5" fill="url(#body-redmi)"/>
+  <!-- Subtle studio sheen -->
+  <path d="M64 50.5C64 39.7 72.7 31 83.5 31H156.5C167.3 31 176 39.7 176 50.5V125L64 185V50.5Z" fill="url(#sheen-redmi)"/>
+  
+  
+      <rect x="72" y="39" width="46" height="54" rx="11" fill="#22324B" stroke="#9AA7BA" stroke-width="1.1"/>
+      
+  <circle cx="86" cy="53" r="8.5" fill="#172030" stroke="#C4CEDC" stroke-width="1.4"/>
+  <circle cx="86" cy="53" r="4.8" fill="url(#lens-redmi)"/>
+  <circle cx="84.1" cy="51.0" r="1.9" fill="#90B4FF" fill-opacity="0.55"/>
+      
+  <circle cx="86" cy="78" r="8.5" fill="#172030" stroke="#C4CEDC" stroke-width="1.4"/>
+  <circle cx="86" cy="78" r="4.8" fill="url(#lens-redmi)"/>
+  <circle cx="84.1" cy="76.0" r="1.9" fill="#90B4FF" fill-opacity="0.55"/>
+      
+  <circle cx="106" cy="65" r="5.2" fill="#172030" stroke="#B0BCCD" stroke-width="1.4"/>
+  <circle cx="106" cy="65" r="2.9" fill="url(#lens-redmi)"/>
+  <circle cx="104.9" cy="63.8" r="1.1" fill="#90B4FF" fill-opacity="0.55"/>
+      <circle cx="106" cy="49" r="3" fill="#F5E8CB"/>
+    
+  <!-- Subtle bottom accent dot/line -->
+  <rect x="108" y="218" width="24" height="2.2" rx="1.1" fill="#214DCE" fill-opacity="0.28"/>
+</svg>

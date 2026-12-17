@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" width="360" height="480" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="hf-frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DCE3ED"/>
+      <stop offset="45%" stop-color="#9BA7B8"/>
+      <stop offset="100%" stop-color="#D2DAE5"/>
+    </linearGradient>
+    <linearGradient id="hf-wall" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#132549"/>
+      <stop offset="50%" stop-color="#1D41A8"/>
+      <stop offset="100%" stop-color="#0B1424"/>
+    </linearGradient>
+    <linearGradient id="hf-arc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7EA6FF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#214DCE" stop-opacity="0.06"/>
+    </linearGradient>
+    <radialGradient id="hf-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0B1424" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#0B1424" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0B1424" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="180" cy="442" rx="105" ry="18" fill="url(#hf-shadow)"/>
+  <rect x="275" y="138" width="4" height="36" rx="2" fill="#95A1B3"/>
+  <rect x="81" y="122" width="4" height="28" rx="2" fill="#95A1B3"/>
+  <rect x="81" y="160" width="4" height="28" rx="2" fill="#95A1B3"/>
+  <rect x="85" y="34" width="190" height="384" rx="34" fill="url(#hf-frame)"/>
+  <rect x="90" y="39" width="180" height="374" rx="30" fill="#070B14"/>
+  <rect x="96" y="45" width="168" height="362" rx="25" fill="url(#hf-wall)"/>
+  <!-- Subtle abstract wallpaper arcs -->
+  <circle cx="205" cy="180" r="110" fill="url(#hf-arc)"/>
+  <circle cx="135" cy="300" r="85" fill="#C2CAD6" fill-opacity="0.11"/>
+  <path d="M96 270 Q180 210 264 250 V407 H96 Z" fill="#0B1424" fill-opacity="0.45"/>
+  <!-- Front camera pill & minimal clock readout -->
+  <rect x="163" y="54" width="34" height="9" rx="4.5" fill="#070B14"/>
+  <circle cx="188" cy="58.5" r="2.5" fill="#233764"/>
+  <text x="180" y="122" text-anchor="middle" fill="#F6F7FA" fill-opacity="0.92" font-family="sans-serif" font-size="34" font-weight="600">10:12</text>
+  <rect x="150" y="396" width="60" height="3" rx="1.5" fill="#F6F7FA" fill-opacity="0.5"/>
+  <!-- Glass sheen -->
+  <path d="M96 70C96 56.2 107.2 45 121 45H239C252.8 45 264 56.2 264 70V170L96 250V70Z" fill="#FFFFFF" fill-opacity="0.09"/>
+</svg>

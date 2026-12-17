@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="240" height="280" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg-nokia" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EEF1F6"/>
+      <stop offset="100%" stop-color="#E4E9F1"/>
+    </linearGradient>
+    <linearGradient id="frame-nokia" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#CCD4E0"/>
+      <stop offset="50%" stop-color="#8490A3"/>
+      <stop offset="100%" stop-color="#CCD4E0"/>
+    </linearGradient>
+    <linearGradient id="body-nokia" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#1A2D4A"/>
+      <stop offset="100%" stop-color="#0E1A2E"/>
+    </linearGradient>
+    <linearGradient id="sheen-nokia" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="lens-nokia" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#3C599B"/>
+      <stop offset="45%" stop-color="#0E1A30"/>
+      <stop offset="100%" stop-color="#050912"/>
+    </radialGradient>
+    <radialGradient id="shadow-nokia" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0B1424" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#0B1424" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0B1424" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="240" height="280" rx="16" fill="url(#bg-nokia)"/>
+  <ellipse cx="120" cy="249" rx="64" ry="11" fill="url(#shadow-nokia)"/>
+
+  <!-- Side buttons -->
+  <rect x="179" y="84" width="3" height="22" rx="1.5" fill="#8490A3"/>
+  <rect x="58" y="76" width="3" height="18" rx="1.5" fill="#8490A3"/>
+  <rect x="58" y="100" width="3" height="18" rx="1.5" fill="#8490A3"/>
+
+  <!-- Outer metal frame -->
+  <rect x="61" y="28" width="118" height="218" rx="22" fill="url(#frame-nokia)"/>
+  <!-- Inner glass back -->
+  <rect x="64" y="31" width="112" height="212" rx="19.5" fill="url(#body-nokia)"/>
+  <!-- Subtle studio sheen -->
+  <path d="M64 50.5C64 39.7 72.7 31 83.5 31H156.5C167.3 31 176 39.7 176 50.5V125L64 185V50.5Z" fill="url(#sheen-nokia)"/>
+  
+  
+      <rect x="108" y="42" width="24" height="54" rx="12" fill="#121C2E" stroke="#9FAAB9" stroke-width="1.2"/>
+      
+  <circle cx="120" cy="56" r="7.2" fill="#172030" stroke="#C2CAD6" stroke-width="1.4"/>
+  <circle cx="120" cy="56" r="4.0" fill="url(#lens-nokia)"/>
+  <circle cx="118.4" cy="54.3" r="1.6" fill="#90B4FF" fill-opacity="0.55"/>
+      
+  <circle cx="120" cy="77" r="7.2" fill="#172030" stroke="#C2CAD6" stroke-width="1.4"/>
+  <circle cx="120" cy="77" r="4.0" fill="url(#lens-nokia)"/>
+  <circle cx="118.4" cy="75.3" r="1.6" fill="#90B4FF" fill-opacity="0.55"/>
+      <circle cx="139" cy="54" r="3" fill="#F4E7C9"/>
+    
+  <!-- Subtle bottom accent dot/line -->
+  <rect x="108" y="218" width="24" height="2.2" rx="1.1" fill="#214DCE" fill-opacity="0.28"/>
+</svg>

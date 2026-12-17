@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="240" height="280" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg-tecno" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EEF1F6"/>
+      <stop offset="100%" stop-color="#E4E9F1"/>
+    </linearGradient>
+    <linearGradient id="frame-tecno" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D0D7E2"/>
+      <stop offset="50%" stop-color="#8A96A8"/>
+      <stop offset="100%" stop-color="#D0D7E2"/>
+    </linearGradient>
+    <linearGradient id="body-tecno" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#263042"/>
+      <stop offset="100%" stop-color="#141B27"/>
+    </linearGradient>
+    <linearGradient id="sheen-tecno" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="lens-tecno" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#3C599B"/>
+      <stop offset="45%" stop-color="#0E1A30"/>
+      <stop offset="100%" stop-color="#050912"/>
+    </radialGradient>
+    <radialGradient id="shadow-tecno" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0B1424" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#0B1424" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0B1424" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="240" height="280" rx="16" fill="url(#bg-tecno)"/>
+  <ellipse cx="120" cy="249" rx="64" ry="11" fill="url(#shadow-tecno)"/>
+
+  <!-- Side buttons -->
+  <rect x="179" y="84" width="3" height="22" rx="1.5" fill="#8A96A8"/>
+  <rect x="58" y="76" width="3" height="18" rx="1.5" fill="#8A96A8"/>
+  <rect x="58" y="100" width="3" height="18" rx="1.5" fill="#8A96A8"/>
+
+  <!-- Outer metal frame -->
+  <rect x="61" y="28" width="118" height="218" rx="22" fill="url(#frame-tecno)"/>
+  <!-- Inner glass back -->
+  <rect x="64" y="31" width="112" height="212" rx="19.5" fill="url(#body-tecno)"/>
+  <!-- Subtle studio sheen -->
+  <path d="M64 50.5C64 39.7 72.7 31 83.5 31H156.5C167.3 31 176 39.7 176 50.5V125L64 185V50.5Z" fill="url(#sheen-tecno)"/>
+  
+  
+      <path d="M72 44 C72 40 75 38 79 38 H115 C119 38 122 41 122 45 V80 C122 86 116 93 108 95 L79 95 C75 95 72 92 72 88 Z" fill="#151D2B" stroke="#9EA9BA" stroke-width="1.2"/>
+      
+  <circle cx="86" cy="53" r="8.2" fill="#172030" stroke="#C2CAD6" stroke-width="1.4"/>
+  <circle cx="86" cy="53" r="4.6" fill="url(#lens-tecno)"/>
+  <circle cx="84.2" cy="51.0" r="1.8" fill="#90B4FF" fill-opacity="0.55"/>
+      
+  <circle cx="108" cy="53" r="7.2" fill="#172030" stroke="#C2CAD6" stroke-width="1.4"/>
+  <circle cx="108" cy="53" r="4.0" fill="url(#lens-tecno)"/>
+  <circle cx="106.4" cy="51.3" r="1.6" fill="#90B4FF" fill-opacity="0.55"/>
+      
+  <circle cx="86" cy="77" r="8.2" fill="#172030" stroke="#C2CAD6" stroke-width="1.4"/>
+  <circle cx="86" cy="77" r="4.6" fill="url(#lens-tecno)"/>
+  <circle cx="84.2" cy="75.0" r="1.8" fill="#90B4FF" fill-opacity="0.55"/>
+      <circle cx="108" cy="76" r="3.4" fill="#F4E7CA"/>
+    
+  <!-- Subtle bottom accent dot/line -->
+  <rect x="108" y="218" width="24" height="2.2" rx="1.1" fill="#214DCE" fill-opacity="0.28"/>
+</svg>
